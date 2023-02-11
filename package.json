@@ -1,13 +1,12 @@
-
 {
   "name": "server",
   "version": "1.0.0",
   "description": "server for coursera clone",
   "main": "app.js",
   "scripts": {
-    "start": "node app",
+    "start": "node init && node app",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon app.js"
+    "dev": "node init && nodemon app.js"
   },
   "keywords": [
     "react",
